@@ -1,0 +1,27 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    
+    {
+      "name": "Flutter on Android",
+      "request": "launch",
+      "type": "dart",
+      "deviceId": "Pixel_8_Pro"
+    },
+    {
+      "name": "Flutter on iOS",
+      "request": "launch",
+      "type": "dart",
+      "deviceId": "apple_ios_simulator"
+    },
+  ],
+  "compounds": [
+    {
+      "name": "Flutter on Both (Compound)",
+      "configurations": [
+        "Flutter on Android",
+        "Flutter on iOS"
+      ]
+    }
+  ]
+}
